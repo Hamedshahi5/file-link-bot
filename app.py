@@ -9,7 +9,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 TOKEN = os.environ.get("BOT_TOKEN", "")
 ADMIN = int(os.environ.get("ADMIN_ID", "8001036981"))
 BASE = os.environ.get("BASE_URL", "").rstrip("/")
-PORT = int(os.environ.get("PORT", "8080"))
+PORT = int(os.environ.get("PORT", "3000"))
 DATA = os.environ.get("DATA_DIR", os.path.join(os.path.dirname(__file__), "data"))
 SECRET = os.environ.get("WEBHOOK_SECRET", "")
 os.makedirs(os.path.join(DATA, "files"), exist_ok=True)
